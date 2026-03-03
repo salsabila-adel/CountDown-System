@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    
+}
+.dark{
+    background-image: linear-gradient(rgb(63, 4, 88),black);
+    color: white;
+    padding: 30px;
+    width: 75%;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+#buttons{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 30px;
+
+}
+#startCountDown,#togg,#info{
+    padding: 20px;
+    font-size: 1.2em;
+    margin: 30px;
+    background-color: rgb(170, 95, 241);
+    border-radius: 15px;
+    transition: ease 0.7s;
+}
+
+#startCountDown:hover,
+#togg:hover,
+#info:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.light{
+    background-image: linear-gradient(rgb(180, 144, 198),rgb(255, 255, 255));
+    color: black;
+    padding: 30px;
+    width: 75%;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
